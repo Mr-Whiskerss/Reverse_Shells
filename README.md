@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/Mr-Whiskerss/Reverse_Shells/blob/main/banner.png" alt="Reverse Shells Banner" width="800"/>
-</p>
-
 # 🐚 Reverse Shells Cheat Sheet
 
 A curated collection of reverse shell one-liners and payloads for penetration testing, CTF challenges, and security engagements. Quick copy-paste reference when you need to pop a shell fast.
